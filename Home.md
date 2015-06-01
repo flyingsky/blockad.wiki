@@ -1,6 +1,6 @@
 # How to set up
 
-1. Click here copy proxy
+1. Copy proxy url: https://raw.githubusercontent.com/flyingsky/blockad/master/dist/proxy.youku.pac
 
 2. Go to Settings -> Wi-Fi
 
