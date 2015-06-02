@@ -4,9 +4,9 @@
 
 2. Go to Settings -> Wi-Fi
 
-    <img src="https://github.com/flyingsky/blockad/blob/master/doc/images/help1.png" width=320>
-
 3. Open network advanced page
+
+    <img src="https://github.com/flyingsky/blockad/blob/master/doc/images/help1.png" width=320>
 
 4. Set HTTP PROXY to Auto
 
